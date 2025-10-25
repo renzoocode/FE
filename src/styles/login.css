@@ -1,0 +1,127 @@
+/* === Page Background === */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #5ac8fa, #007aff, #004aad);
+  /* Blue healthcare-style gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* === Login Container === */
+.container {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+  padding: 40px 45px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* === Title === */
+h1 {
+  margin-bottom: 24px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+/* === Form === */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* === Input Groups === */
+.form-group {
+  text-align: left;
+}
+
+.label {
+  font-weight: 500;
+  color: #1e40af;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  background-color: #fff;
+}
+
+/* === Login Button === */
+.button {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-top: 8px;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  transform: translateY(-2px);
+}
+
+/* === Message === */
+.message {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: #1e3a8a;
+}
+
+/* === "Register here" Section === */
+p {
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+p button {
+  color: #2563eb !important;
+  font-weight: 600;
+}
+
+p button:hover {
+  color: #1d4ed8 !important;
+}
+
+/* === Responsive === */
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 25px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}
